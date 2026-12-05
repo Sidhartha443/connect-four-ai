@@ -18,8 +18,8 @@ Requires Python 3.9+.
 
 ```bash
 # 1. get the code
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/Sidhartha443/connect-four-ai.git
+cd connect-four-ai
 
 # 2. (recommended) create a virtual environment
 python -m venv .venv
